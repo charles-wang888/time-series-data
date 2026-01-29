@@ -1,0 +1,142 @@
+[
+  {
+    "timestamp": "2024-09-07T21:02:28.519297",
+    "maintenance_type": "preventive_maintenance",
+    "description": "预防性维护",
+    "duration_hours": 6.440595232722231,
+    "cost": 2168.583837318452,
+    "technician": "技师_2",
+    "parts_replaced": "部件_13",
+    "notes": "维护备注_77"
+  },
+  {
+    "timestamp": "2024-09-12T01:45:28.519297",
+    "maintenance_type": "routine_inspection",
+    "description": "常规检查",
+    "duration_hours": 6.537843505784108,
+    "cost": 2065.707456409412,
+    "technician": "技师_2",
+    "parts_replaced": "部件_7",
+    "notes": "维护备注_28"
+  },
+  {
+    "timestamp": "2024-10-08T14:12:28.519297",
+    "maintenance_type": "component_replacement",
+    "description": "部件更换",
+    "duration_hours": 5.067276585786292,
+    "cost": 848.9124158932106,
+    "technician": "技师_3",
+    "parts_replaced": null,
+    "notes": "维护备注_77"
+  },
+  {
+    "timestamp": "2024-12-17T23:22:28.519297",
+    "maintenance_type": "emergency_repair",
+    "description": "紧急维修",
+    "duration_hours": 2.524608700882085,
+    "cost": 4634.416780143967,
+    "technician": "技师_9",
+    "parts_replaced": "部件_8",
+    "notes": "维护备注_99"
+  },
+  {
+    "timestamp": "2025-01-04T08:33:28.519297",
+    "maintenance_type": "corrective_maintenance",
+    "description": "纠正性维护",
+    "duration_hours": 1.719905728670636,
+    "cost": 1840.8264311148553,
+    "technician": "技师_5",
+    "parts_replaced": null,
+    "notes": "维护备注_69"
+  },
+  {
+    "timestamp": "2025-01-21T06:35:28.519297",
+    "maintenance_type": "corrective_maintenance",
+    "description": "纠正性维护",
+    "duration_hours": 3.7857506293587804,
+    "cost": 2636.121621074394,
+    "technician": "技师_2",
+    "parts_replaced": null,
+    "notes": "维护备注_9"
+  },
+  {
+    "timestamp": "2025-01-27T08:54:28.519297",
+    "maintenance_type": "routine_inspection",
+    "description": "常规检查",
+    "duration_hours": 7.468239621984628,
+    "cost": 4405.737201333603,
+    "technician": "技师_5",
+    "parts_replaced": null,
+    "notes": "维护备注_31"
+  },
+  {
+    "timestamp": "2025-02-03T18:30:28.519297",
+    "maintenance_type": "component_replacement",
+    "description": "部件更换",
+    "duration_hours": 2.225860494474327,
+    "cost": 1179.0651838126414,
+    "technician": "技师_2",
+    "parts_replaced": null,
+    "notes": "维护备注_9"
+  },
+  {
+    "timestamp": "2025-04-11T10:09:28.519297",
+    "maintenance_type": "component_replacement",
+    "description": "部件更换",
+    "duration_hours": 6.955847766758735,
+    "cost": 156.25700751981623,
+    "technician": "技师_2",
+    "parts_replaced": "部件_18",
+    "notes": "维护备注_99"
+  },
+  {
+    "timestamp": "2025-04-15T11:03:28.519297",
+    "maintenance_type": "corrective_maintenance",
+    "description": "纠正性维护",
+    "duration_hours": 4.457553405636904,
+    "cost": 3072.3101956648816,
+    "technician": "技师_4",
+    "parts_replaced": null,
+    "notes": "维护备注_92"
+  },
+  {
+    "timestamp": "2025-05-31T19:58:28.519297",
+    "maintenance_type": "emergency_repair",
+    "description": "紧急维修",
+    "duration_hours": 6.620174400650664,
+    "cost": 4892.124019018937,
+    "technician": "技师_9",
+    "parts_replaced": null,
+    "notes": "维护备注_85"
+  },
+  {
+    "timestamp": "2025-06-10T07:50:28.519297",
+    "maintenance_type": "component_replacement",
+    "description": "部件更换",
+    "duration_hours": 3.4955037885529796,
+    "cost": 1174.6717198706883,
+    "technician": "技师_3",
+    "parts_replaced": "部件_17",
+    "notes": "维护备注_12"
+  },
+  {
+    "timestamp": "2025-07-09T04:00:28.519297",
+    "maintenance_type": "corrective_maintenance",
+    "description": "纠正性维护",
+    "duration_hours": 3.7607393800182876,
+    "cost": 2323.2461610131118,
+    "technician": "技师_5",
+    "parts_replaced": null,
+    "notes": "维护备注_65"
+  },
+  {
+    "timestamp": "2025-07-16T09:18:28.519297",
+    "maintenance_type": "emergency_repair",
+    "description": "紧急维修",
+    "duration_hours": 1.5715369283154699,
+    "cost": 784.188565674981,
+    "technician": "技师_9",
+    "parts_replaced": "部件_18",
+    "notes": "维护备注_96"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "timestamp": "2024-12-19T12:31:28.519297",
+    "maintenance_type": "routine_inspection",
+    "description": "常规检查",
+    "duration_hours": 5.1453613274907735,
+    "cost": 2154.202085145775,
+    "technician": "技师_10",
+    "parts_replaced": "部件_19",
+    "notes": "维护备注_34"
+  },
+  {
+    "timestamp": "2025-01-08T07:37:28.519297",
+    "maintenance_type": "component_replacement",
+    "description": "部件更换",
+    "duration_hours": 5.464034839630589,
+    "cost": 2484.6899171062146,
+    "technician": "技师_4",
+    "parts_replaced": null,
+    "notes": "维护备注_8"
+  },
+  {
+    "timestamp": "2025-04-18T00:48:28.519297",
+    "maintenance_type": "emergency_repair",
+    "description": "紧急维修",
+    "duration_hours": 7.2683214913291145,
+    "cost": 906.7218948674816,
+    "technician": "技师_1",
+    "parts_replaced": "部件_13",
+    "notes": "维护备注_59"
+  },
+  {
+    "timestamp": "2025-05-01T20:47:28.519297",
+    "maintenance_type": "preventive_maintenance",
+    "description": "预防性维护",
+    "duration_hours": 1.0139099952784427,
+    "cost": 433.0082305412105,
+    "technician": "技师_4",
+    "parts_replaced": null,
+    "notes": "维护备注_73"
+  },
+  {
+    "timestamp": "2025-05-16T08:01:28.519297",
+    "maintenance_type": "emergency_repair",
+    "description": "紧急维修",
+    "duration_hours": 1.8761602684042495,
+    "cost": 2366.87753516474,
+    "technician": "技师_2",
+    "parts_replaced": null,
+    "notes": "维护备注_7"
+  },
+  {
+    "timestamp": "2025-06-07T17:27:28.519297",
+    "maintenance_type": "routine_inspection",
+    "description": "常规检查",
+    "duration_hours": 6.109816702842981,
+    "cost": 380.1098372466671,
+    "technician": "技师_10",
+    "parts_replaced": null,
+    "notes": "维护备注_8"
+  },
+  {
+    "timestamp": "2025-07-14T11:46:28.519297",
+    "maintenance_type": "routine_inspection",
+    "description": "常规检查",
+    "duration_hours": 7.767471929635635,
+    "cost": 4639.1982167398255,
+    "technician": "技师_4",
+    "parts_replaced": "部件_6",
+    "notes": "维护备注_63"
+  },
+  {
+    "timestamp": "2025-07-25T14:34:28.519297",
+    "maintenance_type": "routine_inspection",
+    "description": "常规检查",
+    "duration_hours": 0.9545950555776024,
+    "cost": 3668.2465833617953,
+    "technician": "技师_2",
+    "parts_replaced": null,
+    "notes": "维护备注_25"
+  }
+]

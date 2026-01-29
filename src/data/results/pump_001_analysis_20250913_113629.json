@@ -1,0 +1,78 @@
+{
+  "features": {
+    "mean": 495.84407166107803,
+    "std": 31.27363500792901,
+    "var": 978.0402466091629,
+    "skewness": -0.491656750199966,
+    "kurtosis": 5.957157063691854,
+    "min": 95.16077413779664,
+    "max": 608.3405018844701,
+    "range": 513.1797277466735,
+    "median": 495.97003700651874,
+    "q25": 475.1593496799785,
+    "q75": 516.6602881886588,
+    "iqr": 41.50093850868029,
+    "cv": 0.06307151137889438,
+    "zero_crossing_rate": 0.0,
+    "peak_count": 565,
+    "rms": 496.8291026598988,
+    "energy": 1066345159.31931,
+    "mean_abs_diff": 34.11697479475195,
+    "std_abs_diff": 26.63017679082755,
+    "trend_slope": -0.004129547667842078,
+    "trend_r2": 0.027122830366133922,
+    "simple_trend": -0.004129547667842078,
+    "trend_direction": -1,
+    "variability": 0.06307151137889438
+  },
+  "anomaly_result": 10,
+  "trend_result": {
+    "trend_direction": "decreasing",
+    "trend_strength": 0.1646901040321911,
+    "slope": -0.004129547667842182,
+    "r_squared": 0.027122830366133922,
+    "p_value": 1.2059239218722804e-27,
+    "moving_average_trend": {
+      "direction": "stable",
+      "volatility": 1.4699584018865428,
+      "mean_change": -0.006544272981273078,
+      "change_std": 1.4699584018865428
+    },
+    "seasonal_pattern": {
+      "has_seasonality": false,
+      "period": 30,
+      "strength": 0.051046376073493355
+    },
+    "confidence_level": 1.0
+  },
+  "health_result": {
+    "overall_score": 0.028184087519822522,
+    "health_level": "critical",
+    "metric_scores": {
+      "temperature": 0.0,
+      "vibration": 0.0,
+      "current": 0.0,
+      "pressure": 0.0,
+      "efficiency": 0.0,
+      "noise": 0.2818408751982252
+    },
+    "recommendations": [
+      "设备状态严重，建议立即停机检修",
+      "temperature指标异常，需要重点关注",
+      "vibration指标异常，需要重点关注",
+      "current指标异常，需要重点关注",
+      "pressure指标异常，需要重点关注",
+      "efficiency指标异常，需要重点关注",
+      "noise指标异常，需要重点关注"
+    ]
+  },
+  "rul_result": {
+    "rul_days": 365,
+    "confidence": 0.7,
+    "method": "trend_based",
+    "current_health": 0.028184087519822522,
+    "trend_slope": 7.0405353133699716e-06,
+    "critical_threshold": 0.3
+  },
+  "timestamp": "2025-09-13T11:36:29.391399"
+}

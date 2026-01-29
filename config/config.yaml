@@ -1,0 +1,209 @@
+# 智能工厂设备监控与预测系统配置文件
+
+# 系统配置
+system:
+  name: "智能工厂设备监控与预测系统"
+  version: "1.0.0"
+  debug: false
+  log_level: "INFO"
+
+# 数据库配置
+database:
+  influxdb:
+    host: "localhost"
+    port: 8086
+    username: "admin"
+    password: "password"
+    database: "factory_monitoring"
+  
+  redis:
+    host: "localhost"
+    port: 6379
+    password: ""
+    db: 0
+
+# 大模型配置
+llm:
+  ollama:
+    base_url: "http://localhost:11434"
+    model_name: "qwen3:4b"
+    timeout: 30
+    max_tokens: 2048
+  
+  openai:
+    api_key: ""
+    base_url: ""
+    model: "gpt-3.5-turbo"
+
+# 实时监控配置
+realtime_monitoring:
+  update_interval: 1.0  # 秒
+  buffer_size: 1000
+  alert_cooldown: 300  # 秒
+  
+  # 自适应阈值配置
+  adaptive_thresholds:
+    learning_window: 1000
+    adaptation_rate: 0.1
+
+# 特征工程配置
+feature_engineering:
+  window_size: 60  # 秒
+  sampling_rate: 1.0  # Hz
+  
+  # 统计特征
+  statistical_features:
+    enabled: true
+    include_skewness: true
+    include_kurtosis: true
+  
+  # 频域特征
+  frequency_features:
+    enabled: true
+    fft_size: 1024
+  
+  # 模式识别
+  pattern_recognition:
+    enabled: true
+    periodicity_detection: true
+    change_point_detection: true
+
+# 异常检测配置
+anomaly_detection:
+  methods:
+    - "isolation_forest"
+    - "statistical"
+    - "clustering"
+  
+  isolation_forest:
+    contamination: 0.1
+    n_estimators: 100
+  
+  statistical:
+    zscore_threshold: 3.0
+    iqr_multiplier: 1.5
+  
+  clustering:
+    eps: 0.5
+    min_samples: 5
+
+# 多模态融合配置
+multimodal_fusion:
+  weights:
+    sensor: 0.4
+    image: 0.3
+    audio: 0.3
+  
+  image_processing:
+    enabled: true
+    features:
+      - "basic"
+      - "texture"
+      - "edge"
+      - "color"
+  
+  audio_processing:
+    enabled: true
+    sample_rate: 22050
+    features:
+      - "mfcc"
+      - "spectral"
+      - "time_domain"
+
+# 设备配置
+devices:
+  motor_001:
+    type: "motor"
+    sampling_rate: 1.0
+    alert_rules:
+      - name: "temperature_high"
+        condition: "temperature > threshold"
+        threshold: 80.0
+        severity: "warning"
+        message_template: "电机温度过高: {temperature}°C"
+        cooldown_minutes: 5
+      
+      - name: "vibration_high"
+        condition: "vibration > threshold"
+        threshold: 10.0
+        severity: "critical"
+        message_template: "电机振动异常: {vibration} mm/s"
+        cooldown_minutes: 2
+  
+  pump_001:
+    type: "pump"
+    sampling_rate: 1.0
+    alert_rules:
+      - name: "pressure_low"
+        condition: "pressure < threshold"
+        threshold: 2.0
+        severity: "critical"
+        message_template: "泵压力过低: {pressure} bar"
+        cooldown_minutes: 1
+  
+  compressor_001:
+    type: "compressor"
+    sampling_rate: 1.0
+    alert_rules:
+      - name: "temperature_critical"
+        condition: "temperature > threshold"
+        threshold: 90.0
+        severity: "critical"
+        message_template: "压缩机温度过高: {temperature}°C"
+        cooldown_minutes: 1
+
+# API配置
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 1
+  
+  # CORS配置
+  cors:
+    allow_origins: ["*"]
+    allow_methods: ["*"]
+    allow_headers: ["*"]
+
+# 通知配置
+notifications:
+  email:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    username: ""
+    password: ""
+    recipients: []
+  
+  webhook:
+    enabled: false
+    url: ""
+    timeout: 10
+  
+  wechat:
+    enabled: false
+    webhook_url: ""
+
+# 数据存储配置
+storage:
+  data_retention_days: 90
+  backup_enabled: true
+  backup_interval_hours: 24
+  
+  # 本地存储
+  local:
+    enabled: true
+    data_dir: "data"
+    results_dir: "data/results"
+    logs_dir: "logs"
+
+# 性能配置
+performance:
+  max_concurrent_analyses: 5
+  cache_size: 1000
+  cache_ttl: 3600  # 秒
+  
+  # 批处理配置
+  batch_processing:
+    enabled: true
+    batch_size: 100
+    batch_timeout: 30

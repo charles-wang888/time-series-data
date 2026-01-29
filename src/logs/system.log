@@ -1,0 +1,276 @@
+2025-09-13 11:19:47,716 - __main__ - INFO - 正在初始化智能工厂监控系统...
+2025-09-13 11:19:49,784 - __main__ - INFO - 已配置 3 台设备
+2025-09-13 11:19:49,785 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已启动
+2025-09-13 11:19:49,785 - __main__ - INFO - 系统初始化完成
+2025-09-13 11:19:49,785 - __main__ - INFO - 开始运行演示分析...
+2025-09-13 11:19:58,955 - __main__ - INFO - 正在分析设备: motor_001
+2025-09-13 11:19:59,706 - __main__ - INFO - 提取 motor_001 特征...
+2025-09-13 11:28:07,678 - __main__ - INFO - 正在初始化智能工厂监控系统...
+2025-09-13 11:28:09,752 - __main__ - INFO - 已配置 3 台设备
+2025-09-13 11:28:09,753 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已启动
+2025-09-13 11:28:09,753 - __main__ - INFO - 系统初始化完成
+2025-09-13 11:28:09,901 - __main__ - ERROR - 分析设备 motor_001 时出错: 'numpy.ndarray' object has no attribute 'fillna'
+2025-09-13 11:28:09,953 - __main__ - ERROR - 分析设备 pump_001 时出错: 'numpy.ndarray' object has no attribute 'fillna'
+2025-09-13 11:28:10,005 - __main__ - ERROR - 分析设备 compressor_001 时出错: 'numpy.ndarray' object has no attribute 'fillna'
+2025-09-13 11:28:10,005 - __main__ - INFO - 开始多模态数据融合演示...
+2025-09-13 11:28:10,197 - __main__ - INFO - 多模态融合结果: {'overall_health_score': np.float64(0.27666666666666667), 'risk_level': 'critical', 'recommendations': ['设备状态严重，建议立即停机检修'], 'confidence': 0.6000000000000001}
+2025-09-13 11:28:10,197 - __main__ - INFO - 开始实时监控演示...
+2025-09-13 11:28:10,197 - __main__ - INFO - 设备 motor_001 状态: None
+2025-09-13 11:28:10,197 - __main__ - INFO - 设备 pump_001 状态: None
+2025-09-13 11:28:10,197 - __main__ - INFO - 设备 compressor_001 状态: None
+2025-09-13 11:28:10,753 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:10,753 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:11,754 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:11,754 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:12,755 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:12,755 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:13,756 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:13,756 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:14,756 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:14,756 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:15,757 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:15,757 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:16,758 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:16,758 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:17,758 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:17,758 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:18,759 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:18,759 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:19,762 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:19,762 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:20,270 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:28:19.258173', 'temperature': 44.82504591891274, 'vibration': 2.6439498122990526, 'current': 53.03851485016731, 'pressure': 4.564228850713878}
+2025-09-13 11:28:20,270 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:28:19.258173', 'flow_rate': 489.9559621799952, 'pressure': 5.93556668430235, 'temperature': 39.66309693641262, 'vibration': 1.324100633708646}
+2025-09-13 11:28:20,270 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:28:19.258173', 'pressure': 8.11611481421874, 'temperature': 58.77903087004106, 'vibration': 3.1008952970450703, 'current': 61.564183891983745}
+2025-09-13 11:28:20,764 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:20,765 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:21,765 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:21,765 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:22,766 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:22,766 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:23,767 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:23,767 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:24,768 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:24,768 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:25,769 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:25,770 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:26,769 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:26,769 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:27,770 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:27,771 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:28,770 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:28,770 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:29,771 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:29,772 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:30,351 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:28:29.339264', 'temperature': 46.75883386641293, 'vibration': 3.0603317042305207, 'current': 53.07393582476958, 'pressure': 4.528699997770089}
+2025-09-13 11:28:30,351 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:28:29.339264', 'flow_rate': 511.5571701787475, 'pressure': 5.619103914294615, 'temperature': 38.84847940071896, 'vibration': 1.6786994140968579}
+2025-09-13 11:28:30,351 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:28:29.339264', 'pressure': 8.252271074531428, 'temperature': 60.131919878549354, 'vibration': 3.241420500398642, 'current': 58.21014860604948}
+2025-09-13 11:28:30,774 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:30,774 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:31,780 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:31,780 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:32,778 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:32,778 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:33,776 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:33,777 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:34,780 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:34,780 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:35,778 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:35,778 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:36,782 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:36,782 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:37,778 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:37,778 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:38,783 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:38,783 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:39,780 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:39,780 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:40,450 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:28:39.442254', 'temperature': 48.89583088827849, 'vibration': 3.5192070493190926, 'current': 54.53166352983505, 'pressure': 4.624353658174709}
+2025-09-13 11:28:40,450 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:28:39.442254', 'flow_rate': 496.8206794727256, 'pressure': 5.829840210985431, 'temperature': 41.77070496297616, 'vibration': 1.5002833062707555}
+2025-09-13 11:28:40,450 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:28:39.442254', 'pressure': 8.575036175476068, 'temperature': 56.832651111395805, 'vibration': 2.4478329410203354, 'current': 59.45622931328618}
+2025-09-13 11:28:40,783 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:40,783 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:41,787 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:41,787 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:42,790 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:42,790 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:43,787 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:43,787 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:44,789 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:44,789 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:45,789 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:45,789 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:46,789 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:46,789 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:47,788 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:47,788 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:48,792 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:48,792 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:49,792 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:49,792 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:50,509 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:28:49.497978', 'temperature': 47.0480784453823, 'vibration': 3.9522911501329663, 'current': 58.3410825758574, 'pressure': 5.369700313362215}
+2025-09-13 11:28:50,509 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:28:49.497978', 'flow_rate': 502.9514224432585, 'pressure': 5.574183725862406, 'temperature': 40.103804347230245, 'vibration': 1.4741568446845452}
+2025-09-13 11:28:50,509 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:28:49.497978', 'pressure': 8.957955062056513, 'temperature': 60.309871718478185, 'vibration': 3.1857375917132806, 'current': 57.23488975017239}
+2025-09-13 11:28:50,790 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:50,790 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:51,790 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:51,791 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:52,791 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:52,791 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:53,791 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:53,791 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:54,797 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:54,797 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:55,793 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:55,793 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:56,796 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:56,797 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:57,799 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:57,799 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:58,797 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:58,798 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:28:59,799 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:28:59,799 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:00,591 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:28:59.579202', 'temperature': 51.751573171475506, 'vibration': 4.090757015005883, 'current': 62.59900125677651, 'pressure': 5.360140596898821}
+2025-09-13 11:29:00,591 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:28:59.579202', 'flow_rate': 488.9530027245311, 'pressure': 5.797965345669142, 'temperature': 41.869078989200126, 'vibration': 1.6827525864123372}
+2025-09-13 11:29:00,591 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:28:59.579202', 'pressure': 8.872620039524454, 'temperature': 64.09409181153363, 'vibration': 2.4167023861210817, 'current': 60.29257846615247}
+2025-09-13 11:29:00,796 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:00,796 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:01,802 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:01,802 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:02,798 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:02,798 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:03,800 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:03,800 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:04,801 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:04,801 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:05,802 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:05,803 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:06,803 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:06,803 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:07,797 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:07,798 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:08,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:08,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:09,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:09,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:10,671 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:29:09.663261', 'temperature': 51.43230689720406, 'vibration': 4.998356434048361, 'current': 60.751112659912, 'pressure': 5.494627755860924}
+2025-09-13 11:29:10,671 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:29:09.663261', 'flow_rate': 472.33341024587946, 'pressure': 5.382229250545283, 'temperature': 40.42170716614125, 'vibration': 1.2595070770074253}
+2025-09-13 11:29:10,671 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:29:09.663261', 'pressure': 9.341423534836853, 'temperature': 65.96675642377345, 'vibration': 3.1810999978575665, 'current': 62.15170184083791}
+2025-09-13 11:29:10,803 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:10,803 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:11,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:11,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:12,801 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:12,801 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:13,805 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:13,805 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:14,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:14,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:15,808 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:15,809 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:16,809 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:16,809 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:17,811 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:17,811 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:18,811 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:18,811 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:19,814 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:19,814 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:20,771 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:29:19.760341', 'temperature': 53.584649738009645, 'vibration': 5.812110013612067, 'current': 64.25455496442099, 'pressure': 5.073399680885843}
+2025-09-13 11:29:20,771 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:29:19.760341', 'flow_rate': 478.06993769413606, 'pressure': 5.260616375906088, 'temperature': 38.460693490655196, 'vibration': 1.2125139354148493}
+2025-09-13 11:29:20,771 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:29:19.760341', 'pressure': 9.239814543556411, 'temperature': 67.15793292586271, 'vibration': 3.1417503159650884, 'current': 62.656207304573655}
+2025-09-13 11:29:20,810 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:20,810 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:21,809 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:21,810 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:22,813 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:22,813 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:23,812 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:23,812 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:24,815 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:24,815 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:25,812 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:25,813 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:26,806 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:27,813 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:27,813 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:28,818 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:28,818 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:29,818 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:29,818 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:30,821 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:30,821 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:30,843 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:29:29.829619', 'temperature': 53.48409928293395, 'vibration': 5.873406366322104, 'current': 64.9709685780807, 'pressure': 4.862597668982044}
+2025-09-13 11:29:30,843 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:29:29.829619', 'flow_rate': 441.3157753726107, 'pressure': 5.0385155967253406, 'temperature': 41.79067307013739, 'vibration': 1.4917625525236364}
+2025-09-13 11:29:30,843 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:29:29.829619', 'pressure': 9.36123443722711, 'temperature': 64.67539211906247, 'vibration': 2.4925981011610516, 'current': 62.755427109487066}
+2025-09-13 11:29:31,820 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:31,820 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:32,818 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:32,818 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:33,820 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:33,821 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:34,820 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:34,820 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:35,824 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:35,824 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:36,825 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:36,825 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:37,822 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:37,822 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:38,822 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:38,822 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:39,828 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:39,829 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:40,825 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:40,825 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:40,942 - __main__ - INFO - 设备 motor_001 状态: {'device_id': 'motor_001', 'timestamp': '2025-09-13T11:29:39.929164', 'temperature': 54.44268316587452, 'vibration': 6.93103942255156, 'current': 66.32190156641528, 'pressure': 4.516242231108947}
+2025-09-13 11:29:40,942 - __main__ - INFO - 设备 pump_001 状态: {'device_id': 'pump_001', 'timestamp': '2025-09-13T11:29:39.929164', 'flow_rate': 472.8112009767709, 'pressure': 5.016881495898035, 'temperature': 40.93176408580257, 'vibration': 1.576954177485394}
+2025-09-13 11:29:40,942 - __main__ - INFO - 设备 compressor_001 状态: {'device_id': 'compressor_001', 'timestamp': '2025-09-13T11:29:39.929164', 'pressure': 9.997201099287887, 'temperature': 69.76112190887386, 'vibration': 2.7990223300463817, 'current': 56.35468550636166}
+2025-09-13 11:29:41,826 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:41,826 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:42,829 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:42,830 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:43,830 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:43,830 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:44,828 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:44,828 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:45,829 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:45,829 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:46,834 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:46,834 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:47,833 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:47,833 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:48,830 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:48,830 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:49,830 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:49,830 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:50,832 - src.core.realtime_monitoring.realtime_monitor - ERROR - 条件评估失败: abs(value - mean) > 3 * std, 错误: name 'value' is not defined
+2025-09-13 11:29:50,832 - src.core.realtime_monitoring.realtime_monitor - ERROR - 监控循环错误: '<' not supported between instances of 'str' and 'datetime.datetime'
+2025-09-13 11:29:51,038 - __main__ - INFO - 实时监控性能统计: {'processed_messages': 300, 'alerts_generated': 0, 'last_update': '2025-09-13T11:29:50.832088', 'avg_processing_time': np.float64(0.00734520435333252), 'max_processing_time': np.float64(0.012508392333984375), 'queue_size': 0, 'active_devices': 3, 'active_alerts': 0}
+2025-09-13 11:29:51,038 - __main__ - INFO - 正在关闭系统...
+2025-09-13 11:29:51,825 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已停止
+2025-09-13 11:29:51,825 - __main__ - INFO - 系统已关闭
+2025-09-13 11:29:58,666 - __main__ - INFO - 正在初始化智能工厂监控系统...
+2025-09-13 11:30:00,723 - __main__ - INFO - 已配置 3 台设备
+2025-09-13 11:30:00,724 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已启动
+2025-09-13 11:30:00,724 - __main__ - INFO - 系统初始化完成
+2025-09-13 11:30:00,867 - __main__ - ERROR - 分析设备 motor_001 时出错: 'numpy.ndarray' object has no attribute 'fillna'
+2025-09-13 11:30:00,918 - __main__ - ERROR - 分析设备 pump_001 时出错: 'numpy.ndarray' object has no attribute 'fillna'
+2025-09-13 11:30:00,973 - __main__ - ERROR - 分析设备 compressor_001 时出错: 'numpy.ndarray' object has no attribute 'fillna'
+2025-09-13 11:30:00,973 - __main__ - INFO - 开始多模态数据融合演示...
+2025-09-13 11:30:01,067 - __main__ - INFO - 多模态融合结果: {'overall_health_score': np.float64(0.27666666666666667), 'risk_level': 'critical', 'recommendations': ['设备状态严重，建议立即停机检修'], 'confidence': 0.6000000000000001}
+2025-09-13 11:30:11,226 - __main__ - INFO - 正在关闭系统...
+2025-09-13 11:30:11,730 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已停止
+2025-09-13 11:30:11,730 - __main__ - INFO - 系统已关闭
+2025-09-13 11:34:46,050 - __main__ - INFO - 正在初始化智能工厂监控系统...
+2025-09-13 11:34:48,089 - __main__ - INFO - 已配置 3 台设备
+2025-09-13 11:34:48,091 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已启动
+2025-09-13 11:34:48,091 - __main__ - INFO - 系统初始化完成
+2025-09-13 11:35:42,262 - __main__ - INFO - 分析结果已保存: data/results/motor_001_analysis_20250913_113542.json
+2025-09-13 11:36:29,392 - __main__ - INFO - 分析结果已保存: data/results/pump_001_analysis_20250913_113629.json
+2025-09-13 11:37:13,845 - __main__ - INFO - 分析结果已保存: data/results/compressor_001_analysis_20250913_113713.json
+2025-09-13 11:37:24,170 - __main__ - INFO - 正在关闭系统...
+2025-09-13 11:37:25,149 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已停止
+2025-09-13 11:37:25,149 - __main__ - INFO - 系统已关闭
+2025-09-13 17:35:59,192 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已启动
+2025-09-13 17:36:18,832 - src.core.realtime_monitoring.realtime_monitor - INFO - 实时监控已启动
